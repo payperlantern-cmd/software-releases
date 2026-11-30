@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "PromptForge",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.21.0",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/promptforge-v2.21.0/PromptForge-v2.21.0.zip",
-  "sha256": "fbadf9106951945dd7872a41efba2bc2835e7379e199921bce9cffbbde5e55ec",
-  "size": 7368447,
-  "notes": "GPU selection in Model & runtime: choose multiple GPUs, one specific GPU, or automatically select the card with the most free VRAM before each load. Stable NVIDIA UUID selection, live memory refresh, and localized controls. Existing settings retain all-GPU behavior."
+  "version": "2.22.0",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/promptforge-v2.22.0/PromptForge-v2.22.0.zip",
+  "sha256": "7685b48620d110b7aef768dba743a1fd1558439aef0247e7bf9681423e707fc9",
+  "size": 7379094,
+  "notes": "Add MOSS-Image image-to-prompt and text expansion with captions, ordered tags and precise Layout prompts. Automatically choose a form or select one. Layout uses validated, centered pixel coordinates and displays the matching canvas dimensions."
 }
