@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.30",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.30/ShuzenDaicho-v2.8.30.zip",
-  "sha256": "8aef100be211aa11fb2caae43326f7df8343145aa223fc6d9795b86373cd0882",
-  "size": 73270690,
-  "notes": "写真の取込画面を高速化し、現場・工事写真の表示範囲を優先してサムネイルを読み込みます。"
+  "version": "2.8.31",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.31/ShuzenDaicho-v2.8.31.zip",
+  "sha256": "3cde4eeb87be1c6a32cb9b76c98620ed81c5463f39d8d65c1d9c847e25ba4815",
+  "size": 73272844,
+  "notes": "現場写真・工事写真の動画を右クリックして「削除（ごみ箱へ移動）」を選べるようになりました。"
 }
