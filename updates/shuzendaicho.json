@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.32",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.32/ShuzenDaicho-v2.8.32.zip",
-  "sha256": "373d73577875bb7b86e1d2e2b7be128f96788a9f081b4e33f9a54816bf58082b",
-  "size": 73276392,
-  "notes": "写真取込のファイル一覧で、Shift＋クリックで選んだ行に右クリックで保存チェックを付けたり外したりできます。「選択を解除」で表示中のチェックをまとめて外せます。"
+  "version": "2.8.33",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.33/ShuzenDaicho-v2.8.33.zip",
+  "sha256": "52a8ef155abd15b72bf25734b56069f7a0f23d99409a224da524dc98a380e403",
+  "size": 73282670,
+  "notes": "完全バックアップと復元で登録原本を照合します。報告書素材が不足した物件は読み取り専用で開き、再読み込みできます。写真の認識・差し替えを高速化し、物件の複製範囲を明示しました。"
 }
