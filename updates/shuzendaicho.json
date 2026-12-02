@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.33",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.33/ShuzenDaicho-v2.8.33.zip",
-  "sha256": "52a8ef155abd15b72bf25734b56069f7a0f23d99409a224da524dc98a380e403",
-  "size": 73282670,
-  "notes": "完全バックアップと復元で登録原本を照合します。報告書素材が不足した物件は読み取り専用で開き、再読み込みできます。写真の認識・差し替えを高速化し、物件の複製範囲を明示しました。"
+  "version": "2.8.34",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.34/ShuzenDaicho-v2.8.34.zip",
+  "sha256": "24294467cadeb0516ecc2338cfba3611b34bd5702f9e4197eff939fd50077129",
+  "size": 73283414,
+  "notes": "調査報告書の写真台紙で複数行の現状を同じ写真枠に収め、長文の続きに同じ写真が重複しないようにしました。"
 }
