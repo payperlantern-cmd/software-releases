@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEResourceManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.0.15",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.15/NIKKEResourceManager-v2.0.15.zip",
-  "sha256": "77f6d488eca7cd717baba2b5b9f7c0b9ebe75e9d3ae3f01e89343c11dd1117c5",
-  "size": 328781977,
-  "notes": "剧情语音口型与角色表情同步播放 · Voiced story portraits now animate their original mouth clips · ストーリーの音声に合わせて口形を再生"
+  "version": "2.0.16",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.16/NIKKEResourceManager-v2.0.16.zip",
+  "sha256": "e8c0bfcad2990d53fa3cebd83cb12999de430077a727543b12872682199b8e16",
+  "size": 328785888,
+  "notes": "剧情语音结束显示就绪，优化台词无障碍名称并增加备份进度条。 Story playback status, transcript accessibility and backup progress."
 }
