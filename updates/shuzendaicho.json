@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.38",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.38/ShuzenDaicho-v2.8.38.zip",
-  "sha256": "615bbf3b249a37eed7bcfbb93cacc4b47cae1396a1e6fd89cab3a8db11aa8f67",
-  "size": 85008005,
-  "notes": "現場写真・工事写真をWebP品質85で保存し、原本を物件と撮影日ごとのZIPに保管します。既存の写真も移行します。"
+  "version": "2.8.39",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.39/ShuzenDaicho-v2.8.39.zip",
+  "sha256": "1fe865777b7fc2ce93cf1f33968a51d940fe8d0fe21a2abd0700d543a384c205",
+  "size": 85009784,
+  "notes": "調査報告書と完了報告書のExcel出力時に、写真を印刷寸法に合わせて300 dpi相当まで縮小します。小さい写真は拡大しません。"
 }
