@@ -2,9 +2,9 @@
   "schema": 1,
   "repository": "payperlantern-cmd/software-releases",
   "product": "MusubiStudio2",
-  "version": "0.8.0",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/musubistudio2-v0.8.0/MusubiStudio2-v0.8.0-win-x64.zip",
-  "sha256": "f71c758a1e5490aa336ded6d6cb33abc19387f9ddc8d18f0d5190e1a08030d23",
-  "size": 208770901,
-  "notes": "新增 MOSS-Image LoRA 训练与 musubi-tuner 组件更新。新版更新器验证升级重启后自动清理临时文件，保留资料及回滚备份；支持占用文件重试。已通过 262 项应用检查及 CUDA 小模型训练验证。"
+  "version": "0.8.1",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/musubistudio2-v0.8.1/MusubiStudio2-v0.8.1-win-x64.zip",
+  "sha256": "e04b7c9745a06f1e2f4ec4e023970dd010f4d89c8ceae50e946873cd65ea7087",
+  "size": 208782296,
+  "notes": "修正更新版本校验、组件大小写重命名及失败记录。健康启动后自动清理有完整记录的升级回滚备份，占用时重试；保留异常恢复资料。训练与更新共用互斥锁，修正 UI 测试空跑。通过 268 项应用检查及 25 项更新生命周期测试。"
 }
