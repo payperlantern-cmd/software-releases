@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.35",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.35/ShuzenDaicho-v2.8.35.zip",
-  "sha256": "c625c67279d98d2b443e995392a83d6780b156ab5ef41cbc9b402ba3f0ae79e3",
-  "size": 73284345,
-  "notes": "プロジェクト一覧で物件を右クリックし、現在のモードの内容を「テンプレートとして保存」できるようになりました。"
+  "version": "2.8.38",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.38/ShuzenDaicho-v2.8.38.zip",
+  "sha256": "615bbf3b249a37eed7bcfbb93cacc4b47cae1396a1e6fd89cab3a8db11aa8f67",
+  "size": 85008005,
+  "notes": "現場写真・工事写真をWebP品質85で保存し、原本を物件と撮影日ごとのZIPに保管します。既存の写真も移行します。"
 }
