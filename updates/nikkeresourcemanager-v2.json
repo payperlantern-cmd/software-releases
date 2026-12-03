@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEResourceManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.0.18",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.18/NIKKEResourceManager-v2.0.18.zip",
-  "sha256": "049fcf6fada608af3f2304c29df766fd6377f8255aa67caf11a73dcab26628d1",
-  "size": 328833239,
-  "notes": "通用 Viewer 可为 Spine 动画关联角色语音；资源浏览器支持调整缩略图大小和纯缩略图网格。"
+  "version": "2.0.19",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.19/NIKKEResourceManager-v2.0.19.zip",
+  "sha256": "58b4d6ed0f3111fd29a71a268503dbd1176d0a914107c898359ffc0be3a018ad",
+  "size": 328834311,
+  "notes": "资源浏览器支持连续滚动；返回时恢复选中项和位置，右键导出后打开实际输出目录。"
 }
