@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEResourceManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.0.16",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.16/NIKKEResourceManager-v2.0.16.zip",
-  "sha256": "e8c0bfcad2990d53fa3cebd83cb12999de430077a727543b12872682199b8e16",
-  "size": 328785888,
-  "notes": "剧情语音结束显示就绪，优化台词无障碍名称并增加备份进度条。 Story playback status, transcript accessibility and backup progress."
+  "version": "2.0.17",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.17/NIKKEResourceManager-v2.0.17.zip",
+  "sha256": "6a15fa655d670391e21e64da2ca741657d7c901ddeba166449d2aa1cc61a876c",
+  "size": 328823755,
+  "notes": "新增独立资源浏览器与通用 Viewer 页面；下载显示底部进度条，备份完成显示结果摘要。"
 }
