@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.40",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.40/ShuzenDaicho-v2.8.40.zip",
-  "sha256": "49d2f75bd8e9031fe48542b129d879bb4a670fc6a61511181ea049d7a6bf7877",
-  "size": 85011972,
-  "notes": "報告書の表紙・全景写真・写真台紙、物件図面・資料、道路使用許可の作業図でWebP画像を選択できます。GPS基準写真の選択にも対応しました。"
+  "version": "2.8.41",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.41/ShuzenDaicho-v2.8.41.zip",
+  "sha256": "b94d24039041612decf13fb71e76822a1192e766007a8b3515363ce8932c59d2",
+  "size": 85015209,
+  "notes": "調査報告書をプロジェクトの右クリックでテンプレートとして保存すると、写真台紙の各項目の現状・改修方法・判定・写真説明を引き継ぎます。写真枠は空欄になります。"
 }
