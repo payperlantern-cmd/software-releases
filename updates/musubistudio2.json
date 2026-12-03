@@ -2,9 +2,9 @@
   "schema": 1,
   "repository": "payperlantern-cmd/software-releases",
   "product": "MusubiStudio2",
-  "version": "0.8.1",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/musubistudio2-v0.8.1/MusubiStudio2-v0.8.1-win-x64.zip",
-  "sha256": "e04b7c9745a06f1e2f4ec4e023970dd010f4d89c8ceae50e946873cd65ea7087",
-  "size": 208782296,
-  "notes": "修正更新版本校验、组件大小写重命名及失败记录。健康启动后自动清理有完整记录的升级回滚备份，占用时重试；保留异常恢复资料。训练与更新共用互斥锁，修正 UI 测试空跑。通过 268 项应用检查及 25 项更新生命周期测试。"
+  "version": "0.9.0",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/musubistudio2-v0.9.0/MusubiStudio2-v0.9.0-win-x64.zip",
+  "sha256": "189812705cf45a2b8f92671d3ff5f212d36afffde731dc243881721a44e54fb9",
+  "size": 208818335,
+  "notes": "新增自动、指定单卡、全部 GPU 设置；任务保存 GPU 选择策略。kohya/sd-scripts 与 musubi-tuner 可一起更新，检查环境时一并更新。双卡图像标注已验证；当前原生 Windows 训练环境不支持多卡训练，选择全部 GPU 时会明确提示。通过 284 项应用检查、25 项生命周期测试及 10 项页面与设置检查。"
 }
