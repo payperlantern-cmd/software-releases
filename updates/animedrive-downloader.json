@@ -1,10 +1,10 @@
 {
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/animedrive-downloader-v0.2.0/AnimeDriveDownloader-0.2.0-win-x64.zip",
-  "repository": "payperlantern-cmd/software-releases",
-  "schema": 1,
-  "notes": "Persistent queue, concurrent downloads, configurable start interval and download folder, and portable online updates.",
-  "size": 96757341,
-  "sha256": "0b659ca593d6abf6c277d9c2f62ce4d230489744948aa0254dae5e8dc01e4567",
+  "sha256": "87dcb89934a00cddbf92f242ff9d205175899c5d39840689560f4f8c840492aa",
+  "version": "0.3.0",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/animedrive-downloader-v0.3.0/AnimeDriveDownloader-0.3.0-win-x64.zip",
   "product": "AnimeDriveDownloader",
-  "version": "0.2.0"
+  "size": 97742268,
+  "schema": 1,
+  "notes": "ASDownloader introduces Japanese, English and Chinese UI, the ASD app icon, and defaults of three concurrent tasks and twenty seconds between starts.",
+  "repository": "payperlantern-cmd/software-releases"
 }
