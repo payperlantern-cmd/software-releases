@@ -1,10 +1,10 @@
 {
-  "size": 96911105,
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.4.2/ASDownloader-0.4.2-win-x64.zip",
+  "sha256": "92afea5f9105873a73cc265c0a40b5c3f987994d4f5824d9b0199cf1af13be45",
+  "schema": 1,
+  "notes": "FileQ share links are supported in the host picker, thread extraction and download queue.",
   "repository": "payperlantern-cmd/software-releases",
-  "notes": "Redownload individual files from the beginning using the file context menu. Existing completed files are preserved.",
+  "version": "0.4.2",
   "product": "ASDownloader",
-  "sha256": "77a6da58208fe8c73183cc47c94736b45f8b71881bcf45c10a6691b3a9e4bee1",
-  "version": "0.4.1",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.4.1/ASDownloader-0.4.1-win-x64.zip",
-  "schema": 1
+  "size": 96911734
 }
