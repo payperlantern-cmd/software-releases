@@ -1,10 +1,10 @@
 {
-  "notes": "Fixed the post-verification download handoff for the observed UsersDrive volume-four server and added a bounded retry after a blocked advertising popup. Preserve the original filename when the file page and attachment URL agree. Settings now shows the full destination path and uses the desktop folder picker. Duplicate filenames receive (1), (2) and subsequent suffixes in the destination folder.",
-  "schema": 1,
+  "version": "0.3.5",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.3.5/ASDownloader-0.3.5-win-x64.zip",
+  "sha256": "d43a3028d138b2a5589ece2d6ef872f9fb4d564dd2ba900b3fcd6f9454884366",
+  "notes": "Source rows now show completion progress. Right-click a source to delete its records or clear finished projects, or right-click a file to start, resume or pause that task.",
+  "size": 96897209,
   "repository": "payperlantern-cmd/software-releases",
-  "sha256": "d40ae8bc7cd9694199f894007d6e050102ccbc2a67106cbc95ab9b5fe886b8b3",
-  "version": "0.3.4",
-  "product": "ASDownloader",
-  "size": 96893121,
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.3.4/ASDownloader-0.3.4-win-x64.zip"
+  "schema": 1,
+  "product": "ASDownloader"
 }
