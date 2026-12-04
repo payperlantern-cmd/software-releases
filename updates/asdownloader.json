@@ -1,0 +1,10 @@
+{
+  "sha256": "8396e2c312b08e64b4d0b1571232472fd4e2e08afa181d6c4d96785e3ba7e7ab",
+  "size": 96891998,
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.3.0/ASDownloader-0.3.0-win-x64.zip",
+  "repository": "payperlantern-cmd/software-releases",
+  "schema": 1,
+  "notes": "ASDownloader introduces Japanese, English and Chinese UI, the ASD app icon, and defaults of three concurrent tasks and twenty seconds between starts.",
+  "product": "ASDownloader",
+  "version": "0.3.0"
+}
