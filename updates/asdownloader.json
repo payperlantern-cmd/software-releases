@@ -1,10 +1,10 @@
 {
-  "sha256": "8396e2c312b08e64b4d0b1571232472fd4e2e08afa181d6c4d96785e3ba7e7ab",
-  "size": 96891998,
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.3.0/ASDownloader-0.3.0-win-x64.zip",
-  "repository": "payperlantern-cmd/software-releases",
+  "notes": "Fixed the post-verification download handoff for the observed UsersDrive volume-four server and added a bounded retry after a blocked advertising popup. Preserve the original filename when the file page and attachment URL agree. Settings now shows the full destination path and uses the desktop folder picker. Duplicate filenames receive (1), (2) and subsequent suffixes in the destination folder.",
   "schema": 1,
-  "notes": "ASDownloader introduces Japanese, English and Chinese UI, the ASD app icon, and defaults of three concurrent tasks and twenty seconds between starts.",
+  "repository": "payperlantern-cmd/software-releases",
+  "sha256": "d40ae8bc7cd9694199f894007d6e050102ccbc2a67106cbc95ab9b5fe886b8b3",
+  "version": "0.3.4",
   "product": "ASDownloader",
-  "version": "0.3.0"
+  "size": 96893121,
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.3.4/ASDownloader-0.3.4-win-x64.zip"
 }
