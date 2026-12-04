@@ -1,10 +1,10 @@
 {
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.4.2/ASDownloader-0.4.2-win-x64.zip",
-  "sha256": "92afea5f9105873a73cc265c0a40b5c3f987994d4f5824d9b0199cf1af13be45",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.4.3/ASDownloader-0.4.3-win-x64.zip",
+  "version": "0.4.3",
   "schema": 1,
-  "notes": "FileQ share links are supported in the host picker, thread extraction and download queue.",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "0.4.2",
   "product": "ASDownloader",
-  "size": 96911734
+  "notes": "FileQ downloads now use the original browser response, including files bound to the browser IP.",
+  "size": 96913345,
+  "sha256": "e78db8e71ac254fc553f46e237f6c46bf3c251d7aee620211b064ba591a94ef3"
 }
