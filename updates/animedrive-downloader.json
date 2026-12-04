@@ -1,0 +1,10 @@
+{
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/animedrive-downloader-v0.2.0/AnimeDriveDownloader-0.2.0-win-x64.zip",
+  "repository": "payperlantern-cmd/software-releases",
+  "schema": 1,
+  "notes": "Persistent queue, concurrent downloads, configurable start interval and download folder, and portable online updates.",
+  "size": 96757341,
+  "sha256": "0b659ca593d6abf6c277d9c2f62ce4d230489744948aa0254dae5e8dc01e4567",
+  "product": "AnimeDriveDownloader",
+  "version": "0.2.0"
+}
