@@ -1,10 +1,10 @@
 {
-  "notes": "Selectable extraction hosts and unrestricted HTTP(S) download buttons. Resume across restart, copy full links, add multiple URLs and resize the queue. Files save directly in the download directory.",
-  "version": "0.4.0",
-  "size": 96910233,
-  "sha256": "70ef9540c2d147047420f06829fcdaeec08947bda74a05c99ed4e68775f4739b",
+  "size": 96911105,
   "repository": "payperlantern-cmd/software-releases",
-  "schema": 1,
+  "notes": "Redownload individual files from the beginning using the file context menu. Existing completed files are preserved.",
   "product": "ASDownloader",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.4.0/ASDownloader-0.4.0-win-x64.zip"
+  "sha256": "77a6da58208fe8c73183cc47c94736b45f8b71881bcf45c10a6691b3a9e4bee1",
+  "version": "0.4.1",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.4.1/ASDownloader-0.4.1-win-x64.zip",
+  "schema": 1
 }
