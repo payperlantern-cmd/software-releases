@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.43",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.43/ShuzenDaicho-v2.8.43.zip",
-  "sha256": "560f7d549f7ae512bf46cbb489aa6de94c22525a44a0450e52713fe21cce9ec3",
-  "size": 85019250,
-  "notes": "全景写真の一覧へ画像をドロップして追加、写真枠へ1枚ドロップして差し替えができます。写真の取込中に進捗を表示します。原本ZIPの作成を設定で切り替えられます。同名物件でも原本ZIPには実際の物件名を使います。"
+  "version": "2.8.44",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.44/ShuzenDaicho-v2.8.44.zip",
+  "sha256": "a645c2285d073f3a375d3d797efcccbef2b2d5db3e203721de8c972048aa6157",
+  "size": 85028282,
+  "notes": "プロジェクト削除時に、その物件の Archive フォルダーを一緒にごみ箱へ移せます。移動後は同じ物件名のフォルダーを再利用できます。"
 }
