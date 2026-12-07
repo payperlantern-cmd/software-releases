@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.41",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.41/ShuzenDaicho-v2.8.41.zip",
-  "sha256": "b94d24039041612decf13fb71e76822a1192e766007a8b3515363ce8932c59d2",
-  "size": 85015209,
-  "notes": "調査報告書をプロジェクトの右クリックでテンプレートとして保存すると、写真台紙の各項目の現状・改修方法・判定・写真説明を引き継ぎます。写真枠は空欄になります。"
+  "version": "2.8.42",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.42/ShuzenDaicho-v2.8.42.zip",
+  "sha256": "21e11f7a1bb6f28c2af25216fbdb8c59ef93b9048d20d9cae19fc6eada5a8839",
+  "size": 85016819,
+  "notes": "写真の取込先には現在の物件名を表示します。写真台紙の一覧へ画像をドロップして追加、写真枠へ1枚ドロップして差し替えができます。"
 }
