@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.45",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.45/ShuzenDaicho-v2.8.45.zip",
-  "sha256": "8bd01752f53bc61efba41cbe3755a4c78dec81c0aad10a4680e592789ae6d89f",
-  "size": 85029065,
-  "notes": "完全バックアップには台帳で使用する写真・動画・図面を保存します。取込時の写真原本ZIPは独立して管理し、削除済みでもバックアップと復元ができます。旧形式のバックアップを復元する場合も原本ZIPは展開しません。"
+  "version": "2.8.46",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.46/ShuzenDaicho-v2.8.46.zip",
+  "sha256": "d9082b9ccae610e3921e248d9381923fda9ab277dd6025c6e6794a9be0499fef",
+  "size": 85034167,
+  "notes": "自動バックアップは起動15分後に一度だけ確認します。保存先の完全バックアップを画面を出さずに照合し、結果を settings/backup.log に記録します。手動・自動の完全バックアップが成功した日時から次の周期を数えます。"
 }
