@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.47",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.47/ShuzenDaicho-v2.8.47.zip",
-  "sha256": "3206fbf5179b5b048596933052bcb4e24bbb8451fe407618686d9ebe1606247c",
-  "size": 85036102,
-  "notes": "道路使用許可の作業図で、縮尺校正の始点と終点をクリックまたはドラッグで指定できます。実距離は mm・m に対応し、3t平ボディの線とラベルも車体に合わせて拡大縮小します。"
+  "version": "2.8.48",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.48/ShuzenDaicho-v2.8.48.zip",
+  "sha256": "cf2c7035b6ff2a0918ba22dd8c899abb35bb6e7ca8d1567cc1ae3cb63432a5a8",
+  "size": 85037156,
+  "notes": "作業図の3t平ボディは、回転角度を入力してEnterを押すとその場で向きが変わります。全角数字・負の角度・小数に対応します。"
 }
