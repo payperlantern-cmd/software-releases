@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.46",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.46/ShuzenDaicho-v2.8.46.zip",
-  "sha256": "d9082b9ccae610e3921e248d9381923fda9ab277dd6025c6e6794a9be0499fef",
-  "size": 85034167,
-  "notes": "自動バックアップは起動15分後に一度だけ確認します。保存先の完全バックアップを画面を出さずに照合し、結果を settings/backup.log に記録します。手動・自動の完全バックアップが成功した日時から次の周期を数えます。"
+  "version": "2.8.47",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.47/ShuzenDaicho-v2.8.47.zip",
+  "sha256": "3206fbf5179b5b048596933052bcb4e24bbb8451fe407618686d9ebe1606247c",
+  "size": 85036102,
+  "notes": "道路使用許可の作業図で、縮尺校正の始点と終点をクリックまたはドラッグで指定できます。実距離は mm・m に対応し、3t平ボディの線とラベルも車体に合わせて拡大縮小します。"
 }
