@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.49",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.49/ShuzenDaicho-v2.8.49.zip",
-  "sha256": "e8711a522cac710bbdb454b99083c126be0424ea2426a8e278f719b574df988f",
-  "size": 85038096,
-  "notes": "作業図を左右に90度ずつ回転できます。作業図PDFは背景と配置した図形・注記を出力し、図面名・物件名・校正情報の自動印字を省きます。"
+  "version": "2.8.50",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.50/ShuzenDaicho-v2.8.50.zip",
+  "sha256": "532ac1c1eb4ddb7ee40ffe2dcc8e44ce0052f85353fa3a047ed8365774a395e3",
+  "size": 85038520,
+  "notes": "現場写真・工事写真の取込完了時は、保存に成功した件数と選択数を「確認」ボタン付きで表示します。"
 }
