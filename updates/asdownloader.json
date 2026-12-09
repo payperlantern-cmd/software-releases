@@ -1,10 +1,10 @@
 {
-  "version": "0.4.5",
-  "size": 96914169,
-  "schema": 1,
-  "repository": "payperlantern-cmd/software-releases",
-  "sha256": "5becd2c2cbdbbdbb6577dd467acdf4031268d6ff334562e43f1d666e7919c284",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.4.6/ASDownloader-0.4.6-win-x64.zip",
   "product": "ASDownloader",
-  "notes": "Add DailyUploads to thread extraction and browser downloads with manual verification.",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.4.5/ASDownloader-0.4.5-win-x64.zip"
+  "repository": "payperlantern-cmd/software-releases",
+  "version": "0.4.6",
+  "size": 96914372,
+  "schema": 1,
+  "notes": "Keep DailyUploads tasks on their share page during countdown and human verification; receive the file separately in the same browser.",
+  "sha256": "176a57b83eeaf68569af512830392fb48e1860ec9a924ae9ae59899b363e0634"
 }
