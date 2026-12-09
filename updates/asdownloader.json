@@ -1,10 +1,10 @@
 {
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.4.4/ASDownloader-0.4.4-win-x64.zip",
-  "sha256": "c435082851a2bb0bcc7666b1704f691aea314880ead42e147e32b0e4f3bc5b5b",
-  "size": 96913348,
+  "version": "0.4.5",
+  "size": 96914169,
   "schema": 1,
   "repository": "payperlantern-cmd/software-releases",
+  "sha256": "5becd2c2cbdbbdbb6577dd467acdf4031268d6ff334562e43f1d666e7919c284",
   "product": "ASDownloader",
-  "version": "0.4.4",
-  "notes": "Recognize UsersDrive share links with a filename after the file ID when adding forum threads."
+  "notes": "Add DailyUploads to thread extraction and browser downloads with manual verification.",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.4.5/ASDownloader-0.4.5-win-x64.zip"
 }
