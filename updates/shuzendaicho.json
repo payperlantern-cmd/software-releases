@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.50",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.50/ShuzenDaicho-v2.8.50.zip",
-  "sha256": "532ac1c1eb4ddb7ee40ffe2dcc8e44ce0052f85353fa3a047ed8365774a395e3",
-  "size": 85038520,
-  "notes": "現場写真・工事写真の取込完了時は、保存に成功した件数と選択数を「確認」ボタン付きで表示します。"
+  "version": "2.8.51",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.51/ShuzenDaicho-v2.8.51.zip",
+  "sha256": "3648e160791b920f3367db8486960b5c9a5496634b114a3277558b4d53d0e4f2",
+  "size": 85039637,
+  "notes": "手動更新後は、次の正常起動時に一時ファイルを自動削除します。使用中のファイルは後で再試行します。"
 }
