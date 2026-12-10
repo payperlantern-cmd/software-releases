@@ -1,10 +1,10 @@
 {
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.4.6/ASDownloader-0.4.6-win-x64.zip",
-  "product": "ASDownloader",
-  "repository": "payperlantern-cmd/software-releases",
-  "version": "0.4.6",
-  "size": 96914372,
   "schema": 1,
-  "notes": "Keep DailyUploads tasks on their share page during countdown and human verification; receive the file separately in the same browser.",
-  "sha256": "176a57b83eeaf68569af512830392fb48e1860ec9a924ae9ae59899b363e0634"
+  "product": "ASDownloader",
+  "notes": "Show the DailyUploads waiting deadline and automatically retry queued downloads when the site cooldown ends.",
+  "version": "0.4.7",
+  "size": 96915461,
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.4.7/ASDownloader-0.4.7-win-x64.zip",
+  "sha256": "327efacb345d9dde81690aa2f5704bf014d11feb21a54228291742a378e2f8fd",
+  "repository": "payperlantern-cmd/software-releases"
 }
