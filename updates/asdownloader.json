@@ -1,10 +1,10 @@
 {
-  "version": "0.4.8",
-  "notes": "Retry the DailyUploads download control after successive blocked advertising popups or redirects.",
+  "version": "0.4.9",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.4.9/ASDownloader-0.4.9-win-x64.zip",
   "product": "ASDownloader",
-  "size": 96915535,
-  "sha256": "551b16772f1955f883c82719512db8d0b93cb344e5f4dae19ea382275405a150",
-  "schema": 1,
   "repository": "payperlantern-cmd/software-releases",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.4.8/ASDownloader-0.4.8-win-x64.zip"
+  "size": 96915760,
+  "sha256": "eb44183b28ce5c52e22da9f93476a6b2afb415931824ab2aa35ce88911749423",
+  "schema": 1,
+  "notes": "Follow the DailyUploads share response to its HTTPS file server and save the original browser attachment."
 }
