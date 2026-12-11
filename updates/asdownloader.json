@@ -1,10 +1,10 @@
 {
-  "version": "0.4.9",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.4.9/ASDownloader-0.4.9-win-x64.zip",
+  "notes": "Support additional numbered DailyUploads file servers, show a live cooldown and allow individual website retries.",
   "product": "ASDownloader",
+  "size": 96917204,
+  "sha256": "6e47165e1d07879c7d5977ffbb19f85cf8e03d39c5a1d75e6c0e88a04a3b2b10",
   "repository": "payperlantern-cmd/software-releases",
-  "size": 96915760,
-  "sha256": "eb44183b28ce5c52e22da9f93476a6b2afb415931824ab2aa35ce88911749423",
-  "schema": 1,
-  "notes": "Follow the DailyUploads share response to its HTTPS file server and save the original browser attachment."
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.4.10/ASDownloader-0.4.10-win-x64.zip",
+  "version": "0.4.10",
+  "schema": 1
 }
