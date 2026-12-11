@@ -1,10 +1,10 @@
 {
-  "notes": "Support additional numbered DailyUploads file servers, show a live cooldown and allow individual website retries.",
   "product": "ASDownloader",
-  "size": 96917204,
-  "sha256": "6e47165e1d07879c7d5977ffbb19f85cf8e03d39c5a1d75e6c0e88a04a3b2b10",
+  "size": 96923329,
+  "version": "0.4.11",
+  "notes": "Import only MediaFire files from Render-State posts, follow intermediate pages and block unrelated popups.",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.4.11/ASDownloader-0.4.11-win-x64.zip",
   "repository": "payperlantern-cmd/software-releases",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.4.10/ASDownloader-0.4.10-win-x64.zip",
-  "version": "0.4.10",
-  "schema": 1
+  "schema": 1,
+  "sha256": "7d5d807e354eea44c722f1abe8aa18074e065bc82d9f00b924e7499eba0ad712"
 }
