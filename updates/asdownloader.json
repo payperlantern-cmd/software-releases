@@ -1,10 +1,10 @@
 {
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.4.14/ASDownloader-0.4.14-win-x64.zip",
+  "size": 96928176,
+  "version": "0.4.14",
   "product": "ASDownloader",
-  "version": "0.4.13",
-  "size": 96924558,
-  "notes": "Allow DailyUploads file delivery from files-cdn.com and all of its subdomains, including direct links and new-window downloads.",
   "schema": 1,
-  "repository": "payperlantern-cmd/software-releases",
-  "sha256": "44b65ef98539a55d2e800b2dce8fe1167f8bb2916983d831dc4fb3177b6cfddc",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.4.13/ASDownloader-0.4.13-win-x64.zip"
+  "sha256": "61ed4c6f00548f622b094861c4d6210d6a1e56efcc0550ca025a3b76cac7472b",
+  "notes": "Double-click the URL box to select all. Paste text edits the draft. Add from clipboard queues URLs directly. Right-click a task to open its download folder.",
+  "repository": "payperlantern-cmd/software-releases"
 }
