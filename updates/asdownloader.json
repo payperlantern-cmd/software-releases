@@ -1,10 +1,10 @@
 {
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.4.12/ASDownloader-0.4.12-win-x64.zip",
-  "schema": 1,
-  "sha256": "379a299edd9cc51ba7b08cc489c54ae299d28d5e8d58eecc4add971cd82eae18",
-  "notes": "Support DailyUploads dn file servers and queue Render-State posts immediately with independent website sessions.",
   "product": "ASDownloader",
-  "size": 96924547,
-  "version": "0.4.12",
-  "repository": "payperlantern-cmd/software-releases"
+  "version": "0.4.13",
+  "size": 96924558,
+  "notes": "Allow DailyUploads file delivery from files-cdn.com and all of its subdomains, including direct links and new-window downloads.",
+  "schema": 1,
+  "repository": "payperlantern-cmd/software-releases",
+  "sha256": "44b65ef98539a55d2e800b2dce8fe1167f8bb2916983d831dc4fb3177b6cfddc",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/asdownloader-v0.4.13/ASDownloader-0.4.13-win-x64.zip"
 }
