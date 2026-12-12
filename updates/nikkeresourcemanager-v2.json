@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEResourceManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.0.19",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.19/NIKKEResourceManager-v2.0.19.zip",
-  "sha256": "58b4d6ed0f3111fd29a71a268503dbd1176d0a914107c898359ffc0be3a018ad",
-  "size": 328834311,
-  "notes": "资源浏览器支持连续滚动；返回时恢复选中项和位置，右键导出后打开实际输出目录。"
+  "version": "2.0.20",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.20/NIKKEResourceManager-v2.0.20.zip",
+  "sha256": "a20aa0fe0eaaaa31f56c22d380ed309c58971d29c7f3801da9f9cb71ad241d2b",
+  "size": 328845344,
+  "notes": "修复角色羁绊剧情中的画面缺失，按原剧情显示手机聊天、回复分支和插图淡入淡出，转场结束后再显示聊天入口。"
 }
