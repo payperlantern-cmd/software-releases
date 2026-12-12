@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEResourceManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.0.23",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.23/NIKKEResourceManager-v2.0.23.zip",
-  "sha256": "ffdbd7d404e99e76768fca5bf257e38330e2695d2607185a7f56ca8958118fb2",
-  "size": 328863451,
-  "notes": "角色羁绊按角色分列普通剧情和珍藏品剧情。主线按相册顺序补入章间剧情，增加支线任务、地图对话、地图拾取、功能引导和小游戏目录。"
+  "version": "2.0.24",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.24/NIKKEResourceManager-v2.0.24.zip",
+  "sha256": "05fe7e089368e1094b0b5793113fda30e745f42e150414ea1ee51178b39db15b",
+  "size": 328864023,
+  "notes": "修复贝斯蒂战术升级第 1 话等剧情中，贴图尺寸差异导致立绘消失、背景额外等待约 20 秒的问题。无需重新下载资源。"
 }
