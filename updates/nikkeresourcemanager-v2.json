@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEResourceManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.0.29",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.29/NIKKEResourceManager-v2.0.29.zip",
-  "sha256": "8fe98f640eb23f23f07babce6a6450dc12cb807726662f43f295452bf6ca675f",
-  "size": 328901895,
-  "notes": "备份结束后自动刷新归档列表，兼容新版剧情数据，恢复主线影片与珍藏品动画的章节和角色入口。"
+  "version": "2.0.30",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.30/NIKKEResourceManager-v2.0.30.zip",
+  "sha256": "80a59f7e01efe93a2868f21165f15db692d2c6158dd17837c1f4d54e2e3251a4",
+  "size": 328910153,
+  "notes": "恢复新版资源包的剧情镜头与转场，分开校验背景和立绘。活动剧情增加日程、角色及补充分类，测试文本独立收纳。"
 }
