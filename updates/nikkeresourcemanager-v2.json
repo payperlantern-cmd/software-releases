@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEResourceManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.0.25",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.25/NIKKEResourceManager-v2.0.25.zip",
-  "sha256": "96084d2aa7d5930a858bf2aef4c2814098c89ca54f66eb7d1283692e62731d1a",
-  "size": 328867308,
-  "notes": "剧情新增主线、活动及支线的手机聊天与回复分支，修复部分高清服装立绘缺失，按已验证的剧情指令显示录像取景框、红灯和电平条。"
+  "version": "2.0.26",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.26/NIKKEResourceManager-v2.0.26.zip",
+  "sha256": "9394e013fccdf4423c6a253b87e098a158a9321533929b07828e338b1a6821e5",
+  "size": 328890712,
+  "notes": "剧情支持珍藏品多层动画、按指令播放本地视频和部分火花与烟雾效果，修复直接跳句时部分镜头短暂黑屏的问题。"
 }
