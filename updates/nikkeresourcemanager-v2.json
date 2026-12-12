@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEResourceManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.0.21",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.21/NIKKEResourceManager-v2.0.21.zip",
-  "sha256": "2a8bbdaaf8eee54012ff5aaf82fc1d919c58bcfa9b75c332bf72a0ea3f7c3897",
-  "size": 328850266,
-  "notes": "共享当前归档的剧情资源索引，加快角色首次加载。手机聊天改为竖屏浮层，角色羁绊可从「此句场景资源」打开匹配的独立聊天。"
+  "version": "2.0.22",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.22/NIKKEResourceManager-v2.0.22.zip",
+  "sha256": "f2e9c7348d1c631c2e7e96e97c7f2d9f2c3747dc7cbff07d136e7265fc82fb11",
+  "size": 328856433,
+  "notes": "角色羁绊在画面内显示单条回应和编号选项，切换场景时优先绘制背景。手机提示使用所选归档的图标，聊天回复跟随消息滚动。"
 }
