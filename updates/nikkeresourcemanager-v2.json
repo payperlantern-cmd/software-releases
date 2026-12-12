@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEResourceManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.0.22",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.22/NIKKEResourceManager-v2.0.22.zip",
-  "sha256": "f2e9c7348d1c631c2e7e96e97c7f2d9f2c3747dc7cbff07d136e7265fc82fb11",
-  "size": 328856433,
-  "notes": "角色羁绊在画面内显示单条回应和编号选项，切换场景时优先绘制背景。手机提示使用所选归档的图标，聊天回复跟随消息滚动。"
+  "version": "2.0.23",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.23/NIKKEResourceManager-v2.0.23.zip",
+  "sha256": "ffdbd7d404e99e76768fca5bf257e38330e2695d2607185a7f56ca8958118fb2",
+  "size": 328863451,
+  "notes": "角色羁绊按角色分列普通剧情和珍藏品剧情。主线按相册顺序补入章间剧情，增加支线任务、地图对话、地图拾取、功能引导和小游戏目录。"
 }
