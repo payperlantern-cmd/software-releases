@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEResourceManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.0.26",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.26/NIKKEResourceManager-v2.0.26.zip",
-  "sha256": "9394e013fccdf4423c6a253b87e098a158a9321533929b07828e338b1a6821e5",
-  "size": 328890712,
-  "notes": "剧情支持珍藏品多层动画、按指令播放本地视频和部分火花与烟雾效果，修复直接跳句时部分镜头短暂黑屏的问题。"
+  "version": "2.0.27",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.27/NIKKEResourceManager-v2.0.27.zip",
+  "sha256": "e342af6ddce90d838cf60470a1f10a1d76f5cec33246d1488238b0879f2666a7",
+  "size": 328900375,
+  "notes": "完整备份支持按语言多选剧情视频和字幕，校验并复用已有媒体。剧情页自动匹配归档，移除手动打开和获取剧情数据的按钮。"
 }
