@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEResourceManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.0.27",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.27/NIKKEResourceManager-v2.0.27.zip",
-  "sha256": "e342af6ddce90d838cf60470a1f10a1d76f5cec33246d1488238b0879f2666a7",
-  "size": 328900375,
-  "notes": "完整备份支持按语言多选剧情视频和字幕，校验并复用已有媒体。剧情页自动匹配归档，移除手动打开和获取剧情数据的按钮。"
+  "version": "2.0.28",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.28/NIKKEResourceManager-v2.0.28.zip",
+  "sha256": "877907e58edb813d3641b93e38bd292042c267311dc674b87ca0b5ccadc87205",
+  "size": 328901222,
+  "notes": "修复备份完成后需要重启才能看到新归档的问题。兼容新版剧情相册表，恢复剧情视频和角色动画播放。"
 }
