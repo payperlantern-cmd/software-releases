@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEResourceManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.0.28",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.28/NIKKEResourceManager-v2.0.28.zip",
-  "sha256": "877907e58edb813d3641b93e38bd292042c267311dc674b87ca0b5ccadc87205",
-  "size": 328901222,
-  "notes": "修复备份完成后需要重启才能看到新归档的问题。兼容新版剧情相册表，恢复剧情视频和角色动画播放。"
+  "version": "2.0.29",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.29/NIKKEResourceManager-v2.0.29.zip",
+  "sha256": "8fe98f640eb23f23f07babce6a6450dc12cb807726662f43f295452bf6ca675f",
+  "size": 328901895,
+  "notes": "备份结束后自动刷新归档列表，兼容新版剧情数据，恢复主线影片与珍藏品动画的章节和角色入口。"
 }
