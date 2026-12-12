@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEResourceManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.0.20",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.20/NIKKEResourceManager-v2.0.20.zip",
-  "sha256": "a20aa0fe0eaaaa31f56c22d380ed309c58971d29c7f3801da9f9cb71ad241d2b",
-  "size": 328845344,
-  "notes": "修复角色羁绊剧情中的画面缺失，按原剧情显示手机聊天、回复分支和插图淡入淡出，转场结束后再显示聊天入口。"
+  "version": "2.0.21",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.21/NIKKEResourceManager-v2.0.21.zip",
+  "sha256": "2a8bbdaaf8eee54012ff5aaf82fc1d919c58bcfa9b75c332bf72a0ea3f7c3897",
+  "size": 328850266,
+  "notes": "共享当前归档的剧情资源索引，加快角色首次加载。手机聊天改为竖屏浮层，角色羁绊可从「此句场景资源」打开匹配的独立聊天。"
 }
