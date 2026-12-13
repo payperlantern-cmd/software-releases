@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEResourceManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.0.30",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.30/NIKKEResourceManager-v2.0.30.zip",
-  "sha256": "80a59f7e01efe93a2868f21165f15db692d2c6158dd17837c1f4d54e2e3251a4",
-  "size": 328910153,
-  "notes": "恢复新版资源包的剧情镜头与转场，分开校验背景和立绘。活动剧情增加日程、角色及补充分类，测试文本独立收纳。"
+  "version": "2.0.31",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.31/NIKKEResourceManager-v2.0.31.zip",
+  "sha256": "38b4a1bfd8493af4f5843b649e493c27c5247c48dce3878968a09d876b8d4038",
+  "size": 328911474,
+  "notes": "按指令和预设独立校验剧情演出，资源更新后保留已验证的淡入淡出、角色退场、镜头震动和通讯语音效果。"
 }
