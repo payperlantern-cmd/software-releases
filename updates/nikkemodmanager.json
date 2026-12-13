@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEModManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.0.0",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.0.0/NIKKEModManager-v2.0.0.zip",
-  "size": 318943362,
-  "sha256": "8d5cba046020c95b4807e1ac13f3c28254f916d786895b3fb16c7d05683dee84",
-  "notes": "WinUI 3 Mod library, WebView2 Viewer and manual online updates. Save your scene before restarting."
+  "version": "2.2.3",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.2.3/NIKKEModManager-v2.2.3.zip",
+  "size": 553876799,
+  "sha256": "4f55362efeead1e47ffb80bcf062b82725658e654dd37ee2845548b5caa5890d",
+  "notes": "整合资源浏览器、剧情、Viewer 与 Mod 管理。支持资源右键打包入库和本地 MCP。修正剧情通讯窗口，改进无配音口型、粒子轨迹、烟雾着色与录像取景框。更新前请断开本目录的 MCP 连接，更新后重新连接。"
 }
