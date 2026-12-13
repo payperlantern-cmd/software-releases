@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEResourceManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.0.31",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.31/NIKKEResourceManager-v2.0.31.zip",
-  "sha256": "38b4a1bfd8493af4f5843b649e493c27c5247c48dce3878968a09d876b8d4038",
-  "size": 328911474,
-  "notes": "按指令和预设独立校验剧情演出，资源更新后保留已验证的淡入淡出、角色退场、镜头震动和通讯语音效果。"
+  "version": "2.0.32",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.32/NIKKEResourceManager-v2.0.32.zip",
+  "sha256": "54874d1174fae92efe314edb64153ed59b686d754694a1429d1590f4e1b44dc0",
+  "size": 328919875,
+  "notes": "根据所选归档读取口型参数并独立核验滤镜和粒子，恢复新版资源的说话口型、固定粒子与场景滤镜。"
 }
