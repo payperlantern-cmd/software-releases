@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "product": "NIKKEModManager",
+  "repository": "payperlantern-cmd/software-releases",
+  "version": "2.0.0",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.0.0/NIKKEModManager-v2.0.0.zip",
+  "size": 318943362,
+  "sha256": "8d5cba046020c95b4807e1ac13f3c28254f916d786895b3fb16c7d05683dee84",
+  "notes": "WinUI 3 Mod library, WebView2 Viewer and manual online updates. Save your scene before restarting."
+}
