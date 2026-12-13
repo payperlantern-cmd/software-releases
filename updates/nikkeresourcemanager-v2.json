@@ -2,9 +2,9 @@
   "product": "NIKKEResourceManager",
   "schema": 1,
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.0.40",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.40/NIKKEResourceManager-v2.0.40.zip",
-  "size": 328950204,
-  "sha256": "aaed72d0d4c463c754f95c83b906e1b3a81b0d9ca877415203d53fa6830cdf4b",
-  "notes": "修复快速切换剧情时旧画面阻塞新剧情的问题，跳过过期的资源加载任务。新增剧情加载耗时日志 data\\story-load.log，每次启动时重建。"
+  "version": "2.0.41",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.41/NIKKEResourceManager-v2.0.41.zip",
+  "size": 328971429,
+  "sha256": "a6cdaf4ca09374afb8798856aa7e822eb007ceb201551212b1691ec5014fced3",
+  "notes": "通用 Viewer 新图层默认按 1:1 显示。修复调整窗口和恢复场景时的缩放、位置及暂停时间问题。支持原图与 Sprite 预览、图层排序、本地筛选和自定义导出尺寸。静态 PNG 保留原名和原始像素。"
 }
