@@ -2,9 +2,9 @@
   "product": "NIKKEResourceManager",
   "schema": 1,
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.0.41",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.41/NIKKEResourceManager-v2.0.41.zip",
-  "size": 328971429,
-  "sha256": "a6cdaf4ca09374afb8798856aa7e822eb007ceb201551212b1691ec5014fced3",
-  "notes": "通用 Viewer 新图层默认按 1:1 显示。修复调整窗口和恢复场景时的缩放、位置及暂停时间问题。支持原图与 Sprite 预览、图层排序、本地筛选和自定义导出尺寸。静态 PNG 保留原名和原始像素。"
+  "version": "2.0.42",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.42/NIKKEResourceManager-v2.0.42.zip",
+  "size": 328976914,
+  "sha256": "a13b90dae8866009697f4af658c7fd485b460c27a941a937ad74cd8dd1c88703",
+  "notes": "通用 Viewer 新图层和原图默认适应窗口，可手动切换 1:1。新增可调宽度的 Spine 部件栏，支持搜索、隐藏及全部恢复，随场景保存并应用于导出。GIF 和 MP4 可分别设置 1%–400% 的导出比例，默认原尺寸，PNG 序列保留自定义宽高。"
 }
