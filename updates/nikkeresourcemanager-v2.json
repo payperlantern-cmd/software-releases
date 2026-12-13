@@ -2,9 +2,9 @@
   "product": "NIKKEResourceManager",
   "schema": 1,
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.0.38",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.38/NIKKEResourceManager-v2.0.38.zip",
-  "size": 328942933,
-  "sha256": "bd954e12c30c5ac1f2bfe93c68e8c928f1f3249cc2d03cdea58cdc8d4b93d9e1",
-  "notes": "活动剧情显示游戏内标题，按 STORY I、II 和 III 分层。保留项目代号搜索，补齐活动任务目录，分组标注功能引导、测试和缺少台词的场景。"
+  "version": "2.0.40",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.40/NIKKEResourceManager-v2.0.40.zip",
+  "size": 328950204,
+  "sha256": "aaed72d0d4c463c754f95c83b906e1b3a81b0d9ca877415203d53fa6830cdf4b",
+  "notes": "修复快速切换剧情时旧画面阻塞新剧情的问题，跳过过期的资源加载任务。新增剧情加载耗时日志 data\\story-load.log，每次启动时重建。"
 }
