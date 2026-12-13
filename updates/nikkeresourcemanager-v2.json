@@ -1,10 +1,10 @@
 {
-  "schema": 1,
   "product": "NIKKEResourceManager",
+  "schema": 1,
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.0.33",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.33/NIKKEResourceManager-v2.0.33.zip",
-  "sha256": "dfdd219c87349fd7c7c2988713357557747a2c75d53bb5fed320bfee4550771d",
-  "size": 328922493,
-  "notes": "更新后首次正常启动即清理全部已核验的回滚备份，自动重启未确认时支持手动启动补清理。"
+  "version": "2.0.36",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.36/NIKKEResourceManager-v2.0.36.zip",
+  "size": 328931945,
+  "sha256": "0163c9ec35d57f0e5ea045dd359c3dbe085c373f7c6df64f059b35fd0912f1da",
+  "notes": "新增面谈图鉴与好感度选项提示。剧情页面可按角色选择、记忆服装。遇到图集或附加图层异常时，单独恢复该角色的剧情服装并保留选择。"
 }
