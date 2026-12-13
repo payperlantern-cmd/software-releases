@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEResourceManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.0.32",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.32/NIKKEResourceManager-v2.0.32.zip",
-  "sha256": "54874d1174fae92efe314edb64153ed59b686d754694a1429d1590f4e1b44dc0",
-  "size": 328919875,
-  "notes": "根据所选归档读取口型参数并独立核验滤镜和粒子，恢复新版资源的说话口型、固定粒子与场景滤镜。"
+  "version": "2.0.33",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.33/NIKKEResourceManager-v2.0.33.zip",
+  "sha256": "dfdd219c87349fd7c7c2988713357557747a2c75d53bb5fed320bfee4550771d",
+  "size": 328922493,
+  "notes": "更新后首次正常启动即清理全部已核验的回滚备份，自动重启未确认时支持手动启动补清理。"
 }
