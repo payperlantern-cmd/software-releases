@@ -2,9 +2,9 @@
   "product": "NIKKEResourceManager",
   "schema": 1,
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.0.37",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.37/NIKKEResourceManager-v2.0.37.zip",
-  "size": 328933487,
-  "sha256": "ad3e0ccaa1e89838e34a8c450905fa82ebf5de181dddb11bf00d16b4a84762b0",
-  "notes": "剧情画面在渲染请求失败或 WebGL 失效时自动重载一次。新增「刷新画面」按钮，保留当前台词和服装选择。原脚本要求的黑场会单独标注。"
+  "version": "2.0.38",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.38/NIKKEResourceManager-v2.0.38.zip",
+  "size": 328942933,
+  "sha256": "bd954e12c30c5ac1f2bfe93c68e8c928f1f3249cc2d03cdea58cdc8d4b93d9e1",
+  "notes": "活动剧情显示游戏内标题，按 STORY I、II 和 III 分层。保留项目代号搜索，补齐活动任务目录，分组标注功能引导、测试和缺少台词的场景。"
 }
