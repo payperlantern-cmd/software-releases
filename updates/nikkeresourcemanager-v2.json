@@ -2,9 +2,9 @@
   "product": "NIKKEResourceManager",
   "schema": 1,
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.0.36",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.36/NIKKEResourceManager-v2.0.36.zip",
-  "size": 328931945,
-  "sha256": "0163c9ec35d57f0e5ea045dd359c3dbe085c373f7c6df64f059b35fd0912f1da",
-  "notes": "新增面谈图鉴与好感度选项提示。剧情页面可按角色选择、记忆服装。遇到图集或附加图层异常时，单独恢复该角色的剧情服装并保留选择。"
+  "version": "2.0.37",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkeresourcemanager-v2.0.37/NIKKEResourceManager-v2.0.37.zip",
+  "size": 328933487,
+  "sha256": "ad3e0ccaa1e89838e34a8c450905fa82ebf5de181dddb11bf00d16b4a84762b0",
+  "notes": "剧情画面在渲染请求失败或 WebGL 失效时自动重载一次。新增「刷新画面」按钮，保留当前台词和服装选择。原脚本要求的黑场会单独标注。"
 }
