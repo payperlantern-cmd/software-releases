@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEModManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.2.3",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.2.3/NIKKEModManager-v2.2.3.zip",
-  "size": 553876799,
-  "sha256": "4f55362efeead1e47ffb80bcf062b82725658e654dd37ee2845548b5caa5890d",
-  "notes": "整合资源浏览器、剧情、Viewer 与 Mod 管理。支持资源右键打包入库和本地 MCP。修正剧情通讯窗口，改进无配音口型、粒子轨迹、烟雾着色与录像取景框。更新前请断开本目录的 MCP 连接，更新后重新连接。"
+  "version": "2.2.4",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.2.4/NIKKEModManager-v2.2.4.zip",
+  "size": 553881484,
+  "sha256": "510dd6f966028b56833483698509680965c31123a5f4157822ca0a35e60d17ce",
+  "notes": "统一导出总目录，默认使用程序旁的 Exports。Viewer 按解包文件名、类型和序号直接保存图片和动画。Mod 可按原名直接导出，保留右键入库功能。MCP 同步识别导出目录，更新前请断开本目录的 MCP，完成后重新连接。"
 }
