@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEModManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.2.5",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.2.5/NIKKEModManager-v2.2.5.zip",
-  "size": 553885463,
-  "sha256": "c504bf0443a3f26e0fe10a1e90c59127bd16329dc334308b49614a4f33a744a9",
-  "notes": "Viewer 新增「显示图层名称」开关。立绘标注跟随动作、平移和缩放，支持搜索与悬停定位，导出不带标注。MCP 补充了 Spine 骨骼和图集处理的工具分工。更新前请断开本目录的 MCP，更新后重新连接。"
+  "version": "2.2.6",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.2.6/NIKKEModManager-v2.2.6.zip",
+  "size": 553890081,
+  "sha256": "bd5ef143c24ce2047c03b18f144edc47fe32b40690281f0ee501befa74b90fa7",
+  "notes": "Viewer 新增选择模式。悬停显示部件高亮和无框细字，勾选选择模式后点击定位列表，Tab 切换重叠部件。支持 Shift 连选和右键批量操作。更新前请断开本目录的 MCP，更新后重新连接。"
 }
