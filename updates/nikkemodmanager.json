@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEModManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.2.6",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.2.6/NIKKEModManager-v2.2.6.zip",
-  "size": 553890081,
-  "sha256": "bd5ef143c24ce2047c03b18f144edc47fe32b40690281f0ee501befa74b90fa7",
-  "notes": "Viewer 新增选择模式。悬停显示部件高亮和无框细字，勾选选择模式后点击定位列表，Tab 切换重叠部件。支持 Shift 连选和右键批量操作。更新前请断开本目录的 MCP，更新后重新连接。"
+  "version": "2.2.7",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.2.7/NIKKEModManager-v2.2.7.zip",
+  "size": 553893107,
+  "sha256": "636b5371a97d19c97ebfe8ccc93469590c0df85e713a9dc1a365f87cb8aa7d34",
+  "notes": "Viewer 打开模型时按游戏配置选择变身阶段 0，支持手动切换、组合皮肤和场景恢复。修复 C223 眼部缺失及 SD 图集加载越界。更新前请断开本目录的 MCP，更新后重新连接。"
 }
