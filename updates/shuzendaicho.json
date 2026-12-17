@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.53",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.53/ShuzenDaicho-v2.8.53.zip",
-  "sha256": "a46f0052747b4398e1b4c73ba8816ca43d5144443742b61287677a558b086aa5",
-  "size": 85043312,
-  "notes": "調査報告書・工事完了報告書の表紙写真を変更すると、保存後に使わなくなった旧表紙の画像と原本を「報告書素材」から整理します。他のページで使用中の画像や写真台帳の写真は残ります。"
+  "version": "2.8.54",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.54/ShuzenDaicho-v2.8.54.zip",
+  "sha256": "17bb77c15b1fc07a3c0dbd4e2207cfd447df326f2b1a173937db682766d09461",
+  "size": 85048322,
+  "notes": "写真台紙・全景写真で同じ物件の写真台帳の原本を再利用し、切り取り・回転後の画像だけを保存します。番号付きの報告書素材フォルダーは増えません。新しい台帳・バックアップには 2.8.54 以降をご利用ください。"
 }
