@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NovelDesk",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.6.2",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/noveldesk-v2.6.2/NovelDesk-v2.6.2.zip",
-  "sha256": "6f7647c4c0b6c30fb055275b77ce0deaa22f878978899fbc3036109749a79885",
-  "size": 98831728,
-  "notes": "- Matrix 7 readers can look up earlier events, characters and source passages. New indexes use ND-READ-9.2.0 and ND-REVIEW-7.2.0. Resuming a saved task keeps its original settings.\n- Rereading can add a concurrent relationship without moving an existing start date. Review objections and individual time observations on request. Review never starts automatically.\n- Indexed writing selects sources within the chosen timeline and returns prose from the first line. Editorial annotations stay out of retrieval.\n- Updates are online only. Older databases remain separate and are not imported."
+  "version": "2.6.3",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/noveldesk-v2.6.3/NovelDesk-v2.6.3.zip",
+  "sha256": "f00099182125417f7acd1c4a6f605cf39cbd66c5e4f05081747c32c9c91bb209",
+  "size": 98858201,
+  "notes": "- New reading indexes use ND-READ-9.3.0 with ND-REVIEW-7.2.0. Existing indexes keep their saved settings.\n- Readers receive a compact list of disclosed characters and can check identities, directed relationships and original passages.\n- Reading now saves independent valid entries from partially accepted replies. If all entries are rejected, progress stays at the last safe checkpoint.\n- Desktop and MCP diagnostics show lookup outcomes and field errors for each call."
 }
