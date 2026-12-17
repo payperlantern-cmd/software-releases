@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.52",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.52/ShuzenDaicho-v2.8.52.zip",
-  "sha256": "27cf0996069fed4f650837fb3b775e42bb116d581e5772a0f0115e9627f42e15",
-  "size": 85039777,
-  "notes": "現場写真・工事写真で、原本ZIPを作成しない場合も元ファイルの削除設定が有効になります。「削除する」を選ぶと、新たに取り込んだ写真の保存・照合後に元ファイルを削除し、WebP画像だけが残ります。"
+  "version": "2.8.53",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.53/ShuzenDaicho-v2.8.53.zip",
+  "sha256": "a46f0052747b4398e1b4c73ba8816ca43d5144443742b61287677a558b086aa5",
+  "size": 85043312,
+  "notes": "調査報告書・工事完了報告書の表紙写真を変更すると、保存後に使わなくなった旧表紙の画像と原本を「報告書素材」から整理します。他のページで使用中の画像や写真台帳の写真は残ります。"
 }
