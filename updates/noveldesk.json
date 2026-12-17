@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "product": "NovelDesk",
+  "repository": "payperlantern-cmd/software-releases",
+  "version": "2.6.1",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/noveldesk-v2.6.1/NovelDesk-v2.6.1.zip",
+  "sha256": "72363bf560d28407e84ceb387f7d5dca91333e8eeb70e6d793876fd182775c74",
+  "size": 98746261,
+  "notes": "- Removed obsolete reading tables and overlays from fresh indexes. Source checks and manual corrections retain their conflict guards. Chapter selection opens no compact database.\n- Execute revisits covered passages and reads gaps in the selected index. A single thinking preference applies to the queue. Only New index starts another reading edition.\n- Review checks one marked field at a time on request. Confirmed neighbours remain available to writing. Use the Matrix 7 prompt pair and current storage only. Older databases and prompt files stay isolated without conversion.\n- Added a separate Seppia Unbound 1.4 preset and request diagnostics for NInfer. Updates are delivered online only. Review never starts automatically."
+}
