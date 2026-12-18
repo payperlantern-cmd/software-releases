@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NovelDesk",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.6.3",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/noveldesk-v2.6.3/NovelDesk-v2.6.3.zip",
-  "sha256": "f00099182125417f7acd1c4a6f605cf39cbd66c5e4f05081747c32c9c91bb209",
-  "size": 98858201,
-  "notes": "- New reading indexes use ND-READ-9.3.0 with ND-REVIEW-7.2.0. Existing indexes keep their saved settings.\n- Readers receive a compact list of disclosed characters and can check identities, directed relationships and original passages.\n- Reading now saves independent valid entries from partially accepted replies. If all entries are rejected, progress stays at the last safe checkpoint.\n- Desktop and MCP diagnostics show lookup outcomes and field errors for each call."
+  "version": "2.6.4",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/noveldesk-v2.6.4/NovelDesk-v2.6.4.zip",
+  "sha256": "7ac840cd723bcde8a4184dee35f18e5d816564eddd36f96988e8982fc5cf53d4",
+  "size": 98893420,
+  "notes": "- New readings use ND-READ-9.4.0. Previously saved 9.3 indexes keep their original contract.\n- The reader checks for duplicate events and stops a streaming response after three consecutive identical events. Distinct events can share a source range.\n- Optional generation diagnostics show local summaries of timing, repeated output and validation failures. Logging is off by default."
 }
