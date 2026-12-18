@@ -2,9 +2,9 @@
   "schema": 1,
   "repository": "payperlantern-cmd/software-releases",
   "product": "BionicManager",
-  "version": "2.4.0",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/bionicmanager-v2.4.0/BionicManager-v2.4.0-win-x64.zip",
-  "sha256": "D2ED4FB39B3E3BE6AA20BFAFC802A36B72477B27DAA1920829B9DAC1A529E175",
-  "size": 753959,
-  "signature": "m7mRxZWbk96K20ngtL+4x1xKNew0y3OiENis/Up/bYIUNmEr6ot/l4RbtfPFkPEzGihdd4UXEL5Hd/cEnfan/w=="
+  "version": "2.5.0",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/bionicmanager-v2.5.0/BionicManager-v2.5.0-win-x64.zip",
+  "sha256": "2A73FEF68164CF4B186542BE3BAB04668A49BF876EC776F435606092B88E61FB",
+  "size": 764195,
+  "signature": "n8NXawdX5zvAASvjLSK8E87OYtdxJj0/NQ7KkkrlyfEXsSb5Tc6iPYwsvxlKI2xmqUyPVAvMbA4JDl0bMJc/0w=="
 }
