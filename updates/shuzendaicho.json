@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.54",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.54/ShuzenDaicho-v2.8.54.zip",
-  "sha256": "17bb77c15b1fc07a3c0dbd4e2207cfd447df326f2b1a173937db682766d09461",
-  "size": 85048322,
-  "notes": "写真台紙・全景写真で同じ物件の写真台帳の原本を再利用し、切り取り・回転後の画像だけを保存します。番号付きの報告書素材フォルダーは増えません。新しい台帳・バックアップには 2.8.54 以降をご利用ください。"
+  "version": "2.8.55",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.55/ShuzenDaicho-v2.8.55.zip",
+  "sha256": "ec7d7383a1c4c663ef9a9a426e00413897c88a85a02e5f5ce4e91ba2ff712fea",
+  "size": 85055174,
+  "notes": "写真台紙・全景写真へのドラッグ後にプレビューを先に表示し、追加・変更した写真だけを保存します。既存の写真や図面の再読込を省き、待ち時間を短縮しました。"
 }
