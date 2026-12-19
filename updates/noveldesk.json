@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NovelDesk",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.6.4",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/noveldesk-v2.6.4/NovelDesk-v2.6.4.zip",
-  "sha256": "7ac840cd723bcde8a4184dee35f18e5d816564eddd36f96988e8982fc5cf53d4",
-  "size": 98893420,
-  "notes": "- New readings use ND-READ-9.4.0. Previously saved 9.3 indexes keep their original contract.\n- The reader checks for duplicate events and stops a streaming response after three consecutive identical events. Distinct events can share a source range.\n- Optional generation diagnostics show local summaries of timing, repeated output and validation failures. Logging is off by default."
+  "version": "2.6.5",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/noveldesk-v2.6.5/NovelDesk-v2.6.5.zip",
+  "sha256": "56f9c0684f21411aa0a4499a89497beb4efbfd7703b37de7800917b8b6ae45b7",
+  "size": 98900078,
+  "notes": "- Choose from five external 256K profiles for reading and writing. An unset writer inherits the reading choice.\n- Saved obsolete choices prompt for reselection. Model files, split weights, projector and physical GPU identity are checked before use."
 }
