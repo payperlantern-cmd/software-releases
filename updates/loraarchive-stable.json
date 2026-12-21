@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "product": "LoRAArchive",
+  "repository": "payperlantern-cmd/software-releases",
+  "version": "0.5.30",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/loraarchive-v0.5.30/LoRAArchive-v0.5.30.zip",
+  "sha256": "871e26cb5becac819838576c12165545665d61e096bb76aba11509ea28579489",
+  "size": 123964934,
+  "notes": "整页下载全部模型版本及样图，改进 Recipe 提示词复制，保存网站简介与分组触发词，包含 MCP 0.5.28。Firefox 临时扩展请重新载入。Windows x64 portable package with a stable LoRAArchive folder, grouped website triggers, numbered MCP output and all-version page downloads."
+}
