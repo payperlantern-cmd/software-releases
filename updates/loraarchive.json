@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "LoRAArchive",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "0.5.18",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/loraarchive-v0.5.18/LoRAArchive-v0.5.18.zip",
-  "sha256": "126e4eba377df22dafba119ce528689f0c2016832df6214b61f372279f4ee958",
-  "size": 91374625,
-  "notes": "Adds on-demand online application updates with checksum verification, rollback and restart. Preserves model files, archive data, credentials, settings and partial downloads. Firefox temporary add-on requires Reload after upgrade."
+  "version": "0.5.29",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/loraarchive-v0.5.29/LoRAArchive-v0.5.29.zip",
+  "sha256": "36e76bb8df4e4c9009a660b1e83a858b458540ad42fe2d3e2eb7f9b3a5f24a23",
+  "size": 91403172,
+  "notes": "过渡版。重启后请再次点击检查程序更新，安装 0.5.30 或更新版本。This compatibility update enables the new package layout. Check for app updates again after restarting to install the full release."
 }
