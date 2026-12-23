@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "PerfOverlay",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "1.0.8",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/perfoverlay-v1.0.8/PerfOverlay-1.0.8-win-x64.zip",
-  "sha256": "3aa24d33eeac29f9740de8f00750c5a1aa5dbddbc3193215d2bd63acf41c2cb7",
-  "size": 587853,
-  "notes": "See GPU watts and enforced limits in existing usage cells. Toggle Monitoring in the tray and record every 200 ms, 1 second or 5 seconds. Export the last hour of local diagnostics, limit changes and unexpected restart records as CSV."
+  "version": "1.0.9",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/perfoverlay-v1.0.9/PerfOverlay-1.0.9-win-x64.zip",
+  "sha256": "c1026e66cba56f401477ed7e282393fa3fd1a269aacf0bed04c0811fad3c9942",
+  "size": 620346,
+  "notes": "Adds a separate Bionic inference cell with framework and PP or TG tokens per second. Choose 1, 2 or 5 second sampling and export the last hour. GPU power display is unchanged."
 }
