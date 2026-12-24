@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.58",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.58/ShuzenDaicho-v2.8.58.zip",
-  "sha256": "bdfa1bac0e4b52e61f12cefcbec638ebc45b0c1c056c76c81384df4839e6a0e1",
-  "size": 85338499,
-  "notes": "「物件図面・資料」の入口を「道路許可申請」に変更し、葛飾区の道路占用許可申請書を追加しました。正本と写しは一度の入力で作成できます。"
+  "version": "2.8.59",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.59/ShuzenDaicho-v2.8.59.zip",
+  "sha256": "1ed26920c16904032ddcbee5058603a97eeabd005ff49be355b4502a7d637f42",
+  "size": 85340730,
+  "notes": "道路許可申請で物件所在地と物件名を自動入力します。申請者、現場責任者、連絡先と目的の初期値を設定フォルダーから読み込みます。"
 }
