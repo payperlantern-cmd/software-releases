@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.56",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.56/ShuzenDaicho-v2.8.56.zip",
-  "sha256": "57e31e0f87cab6d6b7528c3302c76cb8f6a3b61f7b776cd553f1185f8559c6dc",
-  "size": 85227989,
-  "notes": "道路使用許可申請書に東京都様式を追加しました。埼玉県様式は引き続き利用できます。左側の一覧でテンプレートの並べ替え、複製、名前の変更、削除ができます。記入文字は明朝体を優先します。作業図の「所在地」で赤いピンを置けます。"
+  "version": "2.8.57",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.57/ShuzenDaicho-v2.8.57.zip",
+  "sha256": "c2297b10fd18784f13f2edbeffd0300151f2748f1df495ac3c8bed20e70a03c0",
+  "size": 85234039,
+  "notes": "道路使用許可申請書の現在の入力内容を別名のテンプレートに保存できます。作業図は画像とPDFの直接取込に対応し、必要なページをプレビューで選択できます。"
 }
