@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.66",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.66/ShuzenDaicho-v2.8.66.zip",
-  "sha256": "5dae813587dd938215b2f0945b06309526e02240ffe3cdebfc1a40dcc96f56ef",
-  "size": 86423191,
-  "notes": "葛飾区の道路占用許可申請書で、占用期間と工事期間の「間」の前にあった不要な入力欄を削除しました。"
+  "version": "2.8.67",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.67/ShuzenDaicho-v2.8.67.zip",
+  "sha256": "dd2415491971690288baa097f14bfa5870b0965f99cd45a603cd10bcc7e879ef",
+  "size": 86425803,
+  "notes": "作業図のハッチ色に「透明度」を追加しました。斜線や塗りつぶしを0～100%で調整できます。"
 }
