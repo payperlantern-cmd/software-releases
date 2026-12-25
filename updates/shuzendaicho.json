@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.63",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.63/ShuzenDaicho-v2.8.63.zip",
-  "sha256": "f251245bc3cd8d4159c4c563c0ecfe00b643cd1d466a5df283f560e1a33684e0",
-  "size": 86415352,
-  "notes": "申請書の左上の「保存」または Ctrl+S で現在の物件の選択中の申請書だけを保存できます。作業図のアイコンの表示文字・文字サイズ・太字・文字色を個別に編集でき、3t 平ボディの車種と全長 × 全幅を2行で表示します。"
+  "version": "2.8.64",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.64/ShuzenDaicho-v2.8.64.zip",
+  "sha256": "0a60f8e868c3a96c2d598436835b038d4316c2d55f3e120222e5ca99430e10d2",
+  "size": 86422778,
+  "notes": "作業図の文字入力でサイズ・太字・色を設定できます。文字・アイコンのラベル・寸法の白背景を切り替えられます。ハッチに外枠のみの表示と SOLID を含む7種類の塗りを追加し、図形の設定に「最前面へ」「最背面へ」を追加しました。"
 }
