@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.70",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.70/ShuzenDaicho-v2.8.70.zip",
-  "sha256": "0ddc598d73dc7dc718699ef39cdc6e206e0f2c45d1ff143b9bc49f74964b36dc",
-  "size": 86508778,
-  "notes": "道路許可申請に神奈川県警察の道路使用許可申請書を追加しました。"
+  "version": "2.8.71",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.71/ShuzenDaicho-v2.8.71.zip",
+  "sha256": "0780244e260a0ef989ec1776e01db86e12b9e42b60dead2425e7eca88b71a533",
+  "size": 86513382,
+  "notes": "作業図に背景の透明度調整と文字・白背景の回転を追加し、書体を申請書と統一しました。アイコンや寸法線に文字の向きを合わせられます。物件図面・資料から画像やPDFの指定ページを作業図に直接追加できます。"
 }
