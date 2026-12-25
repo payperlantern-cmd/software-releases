@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.59",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.59/ShuzenDaicho-v2.8.59.zip",
-  "sha256": "1ed26920c16904032ddcbee5058603a97eeabd005ff49be355b4502a7d637f42",
-  "size": 85340730,
-  "notes": "道路許可申請で物件所在地と物件名を自動入力します。申請者、現場責任者、連絡先と目的の初期値を設定フォルダーから読み込みます。"
+  "version": "2.8.60",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.60/ShuzenDaicho-v2.8.60.zip",
+  "sha256": "e68a3e3ad5f37ddcb9ce03a56663bb0204407307192f17a9ea5c7c7708b909d1",
+  "size": 85351989,
+  "notes": "作業図のツールを正方形のアイコンに変更しました。3t平ボディの標準・ロング、アイコンの回転ハンドル、矩形と多角形の斜線ハッチを追加しました。"
 }
