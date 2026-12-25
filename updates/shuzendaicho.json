@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.61",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.61/ShuzenDaicho-v2.8.61.zip",
-  "sha256": "c6da8ff79c9fa4e4c58f7b51eca5b1905fc1aaa7deb84352e98cd3024c90e799",
-  "size": 85358670,
-  "notes": "作業図の一覧上に保存ボタンを追加し、右クリックで図面を複製・削除できるようにしました。縮尺校正を区切り線で分け、線幅の初期値を1に変更し、色の選択にパレットを導入しました。"
+  "version": "2.8.62",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.62/ShuzenDaicho-v2.8.62.zip",
+  "sha256": "126dc9d6ed3c6f0b8fab44a6a42ae7f5444348a8d2eb3b23907525cf563ff22d",
+  "size": 85361864,
+  "notes": "作業図の図形は右クリックまたは Ctrl+C、Ctrl+V、Del でコピー・貼り付け・削除ができます。道路許可申請の入力内容を物件・テンプレートごとに保存します。"
 }
