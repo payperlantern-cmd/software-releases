@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.69",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.69/ShuzenDaicho-v2.8.69.zip",
-  "sha256": "c3b797d9d0d0fdfe6806a43e4cb53af3c6996c2da3c0ca8dcec9215fc0ecf6ec",
-  "size": 86432437,
-  "notes": "道路許可申請のPDFを保存した後、「物件図面・資料」にも追加するか毎回確認します。"
+  "version": "2.8.70",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.70/ShuzenDaicho-v2.8.70.zip",
+  "sha256": "0ddc598d73dc7dc718699ef39cdc6e206e0f2c45d1ff143b9bc49f74964b36dc",
+  "size": 86508778,
+  "notes": "道路許可申請に神奈川県警察の道路使用許可申請書を追加しました。"
 }
