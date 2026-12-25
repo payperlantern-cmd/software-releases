@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.60",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.60/ShuzenDaicho-v2.8.60.zip",
-  "sha256": "e68a3e3ad5f37ddcb9ce03a56663bb0204407307192f17a9ea5c7c7708b909d1",
-  "size": 85351989,
-  "notes": "作業図のツールを正方形のアイコンに変更しました。3t平ボディの標準・ロング、アイコンの回転ハンドル、矩形と多角形の斜線ハッチを追加しました。"
+  "version": "2.8.61",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.61/ShuzenDaicho-v2.8.61.zip",
+  "sha256": "c6da8ff79c9fa4e4c58f7b51eca5b1905fc1aaa7deb84352e98cd3024c90e799",
+  "size": 85358670,
+  "notes": "作業図の一覧上に保存ボタンを追加し、右クリックで図面を複製・削除できるようにしました。縮尺校正を区切り線で分け、線幅の初期値を1に変更し、色の選択にパレットを導入しました。"
 }
