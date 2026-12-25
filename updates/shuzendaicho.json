@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.64",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.64/ShuzenDaicho-v2.8.64.zip",
-  "sha256": "0a60f8e868c3a96c2d598436835b038d4316c2d55f3e120222e5ca99430e10d2",
-  "size": 86422778,
-  "notes": "作業図の文字入力でサイズ・太字・色を設定できます。文字・アイコンのラベル・寸法の白背景を切り替えられます。ハッチに外枠のみの表示と SOLID を含む7種類の塗りを追加し、図形の設定に「最前面へ」「最背面へ」を追加しました。"
+  "version": "2.8.65",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.65/ShuzenDaicho-v2.8.65.zip",
+  "sha256": "94041bae579c21274acf0cb7bc591e38c47894a36cdec661cebbb49a8317e75c",
+  "size": 86422843,
+  "notes": "作業図はA4横、申請書はA4縦でPDF出力します。一括PDFでもページごとに用紙の向きが切り替わります。"
 }
