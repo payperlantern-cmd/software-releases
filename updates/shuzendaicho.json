@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.67",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.67/ShuzenDaicho-v2.8.67.zip",
-  "sha256": "dd2415491971690288baa097f14bfa5870b0965f99cd45a603cd10bcc7e879ef",
-  "size": 86425803,
-  "notes": "作業図のハッチ色に「透明度」を追加しました。斜線や塗りつぶしを0～100%で調整できます。"
+  "version": "2.8.68",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.68/ShuzenDaicho-v2.8.68.zip",
+  "sha256": "7eb0769d3f758fac160b3d73a9c1976421e7db80f7be64412c0419647ed9f00f",
+  "size": 86431386,
+  "notes": "作業図の寸法で矢印の長さと文字サイズを別々に調整できます。太字・文字色・白背景にも対応しました。"
 }
