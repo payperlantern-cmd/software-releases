@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "ShuzenDaicho",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.8.62",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.62/ShuzenDaicho-v2.8.62.zip",
-  "sha256": "126dc9d6ed3c6f0b8fab44a6a42ae7f5444348a8d2eb3b23907525cf563ff22d",
-  "size": 85361864,
-  "notes": "作業図の図形は右クリックまたは Ctrl+C、Ctrl+V、Del でコピー・貼り付け・削除ができます。道路許可申請の入力内容を物件・テンプレートごとに保存します。"
+  "version": "2.8.63",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/shuzendaicho-v2.8.63/ShuzenDaicho-v2.8.63.zip",
+  "sha256": "f251245bc3cd8d4159c4c563c0ecfe00b643cd1d466a5df283f560e1a33684e0",
+  "size": 86415352,
+  "notes": "申請書の左上の「保存」または Ctrl+S で現在の物件の選択中の申請書だけを保存できます。作業図のアイコンの表示文字・文字サイズ・太字・文字色を個別に編集でき、3t 平ボディの車種と全長 × 全幅を2行で表示します。"
 }
