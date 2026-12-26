@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "LoRAArchive",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "0.5.32",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/loraarchive-v0.5.32/LoRAArchive-v0.5.32.zip",
-  "sha256": "dcb74e4dfc128dd1140db1a7e7079cd1ec8a9e3d2f995538c600a635d4a0c333",
-  "size": 123966970,
-  "notes": "MCP 下载任务可按版本跟踪，完成后可核对条目和文件路径，区分校验失败与访问受限。详情页与 MCP 的触发词组间保留两个空行。Track downloads by job or version, verify saved results and distinguish hash failures from access errors. Reload temporary Firefox extensions after updating."
+  "version": "0.5.33",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/loraarchive-v0.5.33/LoRAArchive-v0.5.33.zip",
+  "sha256": "46282e3dc1cf7dd5d15809e58a742e69cb6b51700625e2dff39ec50157cb5336",
+  "size": 220147730,
+  "notes": "原生 WinUI 3 Type1 卡片页，新增分页、卡片大小、最小化和关闭到系统托盘独立选项。"
 }
