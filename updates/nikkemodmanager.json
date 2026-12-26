@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEModManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.2.11",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.2.11/NIKKEModManager-v2.2.11.zip",
-  "size": 554103581,
-  "sha256": "faed756ba898b0bab26774c43fbbebb1ef455b78ae8c353ef9cac6893552a43f",
-  "notes": "战斗预览新增移动视角与射击切换，保留平移和缩放。修复隐藏界面无法射击和部分角色横向瞄准失效，按角色与服装恢复初始位置，支持专属准星、蓄力槽和狙击镜。同步更新 MCP。更新前请断开本目录的 MCP，完成后重新连接。"
+  "version": "2.2.12",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.2.12/NIKKEModManager-v2.2.12.zip",
+  "size": 554159283,
+  "sha256": "7a02c6189617c877703bdb6ee5a7b4bef6f1cf19ff4c81cf087205c5a70b7900",
+  "notes": "战斗预览补全特殊准星、蓄力与锁定提示，改进双持射击、枪械挂点、遮挡和粒子效果。支持手动预览部分技能的黏附弹和延迟引爆。同步更新 MCP。更新前请断开本目录的 MCP，完成后重新连接。"
 }
