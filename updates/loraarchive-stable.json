@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "LoRAArchive",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "1.0.3",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/loraarchive-v1.0.3/LoRAArchive-v1.0.3.zip",
-  "sha256": "e516e428280a46213264e903cbbc91237ab8a68c229750c209dbc2859df09813",
-  "size": 220555904,
-  "notes": "桌面端、Firefox 单项和整页全部版本、MCP 统一获取原始媒体，保留原始字节与来源文件名。模型、图片和导入文件重名时分目录保存。"
+  "version": "1.0.4",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/loraarchive-v1.0.4/LoRAArchive-v1.0.4.zip",
+  "sha256": "d46a96189c21e8b502e635991e417806f87ca7b6feaf8415e3307fe1106d17ee",
+  "size": 220597850,
+  "notes": "获取资料可补齐当前版本的作者原图。模型与 Firefox 一括下载核对作者和来源原名，跳过社区作品。保留未核实文件，仅清理同来源、同 SHA-256 的旧副本。最多三路并发，五秒内最多启动三次请求。"
 }
