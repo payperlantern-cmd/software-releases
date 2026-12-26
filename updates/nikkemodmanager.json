@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEModManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.2.9",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.2.9/NIKKEModManager-v2.2.9.zip",
-  "size": 553914190,
-  "sha256": "8570a9070d0a92c4126a0c3620e80f3264536b7e357c9c1545d5fb20f60b5cfb",
-  "notes": "补充章节特效和珍藏品待机镜头，修复粒子翻转、三轴旋转、网格尺寸和贴图采样，改进通讯窗口焦点切换、立绘加载与战斗阶段皮肤叠加。同步更新 MCP。更新前请断开本目录的 MCP，更新后重新连接。"
+  "version": "2.2.10",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.2.10/NIKKEModManager-v2.2.10.zip",
+  "size": 554084391,
+  "sha256": "33c6cbdaec213042a0b3e95418b3bdb5c8c9db3e3671c09a1450b60c53ee846f",
+  "notes": "新增角色鉴赏页，支持立绘、战斗与 SD 模型。按武器配置瞄准、蓄力和开火，支持独立弹丸散布、曲线弹道、分层特效和可选镜头震动。改进剧情指令播放，同步更新 MCP。更新前断开本目录的 MCP，完成后重新连接。"
 }
