@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "LoRAArchive",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "0.5.33",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/loraarchive-v0.5.33/LoRAArchive-v0.5.33.zip",
-  "sha256": "46282e3dc1cf7dd5d15809e58a742e69cb6b51700625e2dff39ec50157cb5336",
-  "size": 220147730,
-  "notes": "原生 WinUI 3 Type1 卡片页，新增分页、卡片大小、最小化和关闭到系统托盘独立选项。"
+  "version": "1.0.0",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/loraarchive-v1.0.0/LoRAArchive-v1.0.0.zip",
+  "sha256": "d6ee00f2441b3e14e426d2b8cd28dd258ea07de7fafd269ecbb8aa64544c4d24",
+  "size": 220147994,
+  "notes": "LoRA Archive 1.0 · 原生 WinUI 3 Type1 卡片页，新增分页、卡片大小、最小化和关闭到系统托盘独立选项。"
 }
