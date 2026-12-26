@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "PerfOverlay",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "1.0.9",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/perfoverlay-v1.0.9/PerfOverlay-1.0.9-win-x64.zip",
-  "sha256": "c1026e66cba56f401477ed7e282393fa3fd1a269aacf0bed04c0811fad3c9942",
-  "size": 620346,
-  "notes": "Adds a separate Bionic inference cell with framework and PP or TG tokens per second. Choose 1, 2 or 5 second sampling and export the last hour. GPU power display is unchanged."
+  "version": "1.0.10",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/perfoverlay-v1.0.10/PerfOverlay-1.0.10-win-x64.zip",
+  "sha256": "b2cdc4eae9e691fd53c7de028d1f043e8f5cb6de6c8e39fa5d0a5c03cfad69e6",
+  "size": 620557,
+  "notes": "Restores Maya inference speed and shows fresh PP or TG readings on the next overlay refresh without increasing Bionic sampling."
 }
