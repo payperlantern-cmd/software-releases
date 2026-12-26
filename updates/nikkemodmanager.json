@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEModManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.2.13",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.2.13/NIKKEModManager-v2.2.13.zip",
-  "size": 554163621,
-  "sha256": "96967d0a7c62a5cef9b5259d058e23cfc2d79b10f86a034845cf9ec2fce3462c",
-  "notes": "Mod 库新增独立的「预览」勾选。可分别替换角色立绘、掩体、瞄准和服装缩略图，保留预览选择，不影响游戏部署。进入角色预览会定位到最后勾选的角色和服装。同步更新 MCP。更新前请断开本目录的 MCP，完成后重新连接。"
+  "version": "2.2.14",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.2.14/NIKKEModManager-v2.2.14.zip",
+  "size": 554189915,
+  "sha256": "39fe4a1c2b047214861e4506680da2c09d4c6477392f98507374141c2400dac7",
+  "notes": "角色预览新增战斗条件，可选择装填技能、眩晕和爆裂演出中断。修正武器装填、机枪射速、瞄准线和蓄力特效，恢复装填提示和可选战斗语音。同步更新 MCP。更新前请断开本目录的 MCP，完成后重新连接。"
 }
