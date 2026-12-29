@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEModManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.2.15",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.2.15/NIKKEModManager-v2.2.15.zip",
-  "size": 554259377,
-  "sha256": "4acbe9a6c89903b3161ed22e0cc8a2f00882ce479fcad7e3144afa4acc8146c0",
-  "notes": "战斗预览可选最多四名队友协同射击，支持队伍能量、分阶段爆裂、技能换枪、49 条自动效果及随机种子复测。补全命中、变身和条件瞄准特效。更新前请退出 NMM 并断开 MCP，更新完成后重新连接。"
+  "version": "2.2.16",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.2.16/NIKKEModManager-v2.2.16.zip",
+  "size": 554326434,
+  "sha256": "67a4a4e9a7d7b4012f02d2c72200642e3f524db3d76b3ab1dd955deff55258a3",
+  "notes": "Portrait reactions and lip sync, character sights, automatic weapon effects, motorcycle cover and splash checks. Close NMM and disconnect MCP clients before updating. Reconnect afterward."
 }
