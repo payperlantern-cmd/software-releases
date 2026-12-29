@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEModManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.2.16",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.2.16/NIKKEModManager-v2.2.16.zip",
-  "size": 554326434,
-  "sha256": "67a4a4e9a7d7b4012f02d2c72200642e3f524db3d76b3ab1dd955deff55258a3",
-  "notes": "Portrait reactions and lip sync, character sights, automatic weapon effects, motorcycle cover and splash checks. Close NMM and disconnect MCP clients before updating. Reconnect afterward."
+  "version": "2.2.17",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.2.17/NIKKEModManager-v2.2.17.zip",
+  "size": 554364623,
+  "sha256": "afcc96068469b15435d85d6056a1186d3b0832bfd36349a35a358f535617abd9",
+  "notes": "角色预览新增贝斯蒂双飞弹货柜、E.H. 自动积累弹匣、阿妮斯：超级巨星多靶随机索敌，改进拉普拉斯光束、娜由塔换枪、爆裂准星与角色特效。可设置模拟靶标类型和摧毁所需命中次数。已同步内置 MCP。"
 }
