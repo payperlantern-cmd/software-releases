@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEModManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.2.19",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.2.19/NIKKEModManager-v2.2.19.zip",
-  "size": 554391343,
-  "sha256": "4b59b9c21fb1a637fb81dca101c8334932833c06ef7b9d376cf0a6e1d1f0b69c",
-  "notes": "Full archives can now retry missing story media and recognize HD and SD movie tables. Preview Dorothy's burst transformation and effects in both costumes. Close NMM and disconnect MCP clients before updating."
+  "version": "2.2.20",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.2.20/NIKKEModManager-v2.2.20.zip",
+  "size": 554399917,
+  "sha256": "226d66d8a4bcacef3f449556f499f7aac3ff7386dbf76cb2799f53e3b7e52c01",
+  "notes": "剧情回放修复快速切镜和背景运镜，立绘与通讯窗口按剧情指定的角色聚焦，分段配乐支持前奏和循环。MCP 同步至 2.2.20，更新前请退出程序并断开 MCP 客户端。"
 }
