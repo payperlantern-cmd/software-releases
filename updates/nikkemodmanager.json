@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEModManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.2.20",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.2.20/NIKKEModManager-v2.2.20.zip",
-  "size": 554399917,
-  "sha256": "226d66d8a4bcacef3f449556f499f7aac3ff7386dbf76cb2799f53e3b7e52c01",
-  "notes": "剧情回放修复快速切镜和背景运镜，立绘与通讯窗口按剧情指定的角色聚焦，分段配乐支持前奏和循环。MCP 同步至 2.2.20，更新前请退出程序并断开 MCP 客户端。"
+  "version": "2.2.21",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.2.21/NIKKEModManager-v2.2.21.zip",
+  "size": 554399937,
+  "sha256": "c643f0018d05d9def18cca7fd7eb0a19170d42f055f8b7a4401554d7535e352f",
+  "notes": "修复剧情中角色淡入后裙摆等部件的贴图错位，保留原有淡入效果。MCP 同步至 2.2.21。更新前请退出程序并断开 MCP 客户端。"
 }
