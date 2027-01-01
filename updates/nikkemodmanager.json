@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "NIKKEModManager",
   "repository": "payperlantern-cmd/software-releases",
-  "version": "2.2.18",
-  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.2.18/NIKKEModManager-v2.2.18.zip",
-  "size": 554375794,
-  "sha256": "c1ba0a90d91fcae8a3ce4b5c56f9f62ea059844ff2a33f579cd51d5a3ee003d0",
-  "notes": "Vesti now has animated missile pods and trails. Updated c194 light effects and target selection. Try optional HP targets in Battle with c091, c017 or c113. Practice uses normalized damage. Close NMM and disconnect MCP clients before updating."
+  "version": "2.2.19",
+  "url": "https://github.com/payperlantern-cmd/software-releases/releases/download/nikkemodmanager-v2.2.19/NIKKEModManager-v2.2.19.zip",
+  "size": 554391343,
+  "sha256": "4b59b9c21fb1a637fb81dca101c8334932833c06ef7b9d376cf0a6e1d1f0b69c",
+  "notes": "Full archives can now retry missing story media and recognize HD and SD movie tables. Preview Dorothy's burst transformation and effects in both costumes. Close NMM and disconnect MCP clients before updating."
 }
